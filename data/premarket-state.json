@@ -11247,6 +11247,626 @@
     "b6da737cd60157e2ff8ccd32648fda8c9832f5407fb0f527c6e49df7d59c4948": {
       "ts": "Fri, 18 Dec 2026 04:50:00 GMT",
       "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising - Nasdaq"
+    },
+    "28daa792de07f4622080e527978dbaa964366857e87b908b8d96daeeb4da51ff": {
+      "ts": "Wed, 31 Oct 2018 07:00:00 GMT",
+      "title": "How the U.S. midterm elections could ripple through markets - Reuters"
+    },
+    "c503051161229e6c7f8f36259da44e0469b3dfef34df7d8102c209b98644e708": {
+      "ts": "Thu, 17 Dec 2026 07:27:36 GMT",
+      "title": "US Senate confirms three more Trump judges as Republican control nears end - Reuters"
+    },
+    "66abc73c7a95a09b94e2307c36dbab34119d9ce2d97b236bd013f797a84ae69e": {
+      "ts": "Thu, 11 Dec 2025 08:00:00 GMT",
+      "title": "Heading into midterms, Republicans hold edge with older voters, Reuters/Ipsos poll finds - Reuters"
+    },
+    "86da4e6683cb94485c5a040c6a25d78c4d76c40861cd6b25decae07f8e3c5535": {
+      "ts": "Sun, 20 Dec 2026 20:29:51 GMT",
+      "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in? - Reuters"
+    },
+    "64a91482e03446eaae3eef6e95b782168efa3debc429b9e812f389ebb34d1f65": {
+      "ts": "Sat, 19 Dec 2026 11:19:43 GMT",
+      "title": "Republicans confront their Gen Z problem at conservative youth summit - Reuters"
+    },
+    "004455dd5015b0889447dc6130f15f446f69a9ad51556c74d6cede63869407bc": {
+      "ts": "Sat, 19 Dec 2026 11:03:00 GMT",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters"
+    },
+    "17313db20cf151db52524b2c6fb5ee15d3697e26b9a29d284681908b68866739": {
+      "ts": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "title": "North Carolina win gives Democrats biggest US House majority since early 1990s - Reuters"
+    },
+    "f2c103ca2674ed274ff598a389c48ec0212593194fc4c3868c0dc807ea806ea5": {
+      "ts": "Mon, 21 Dec 2026 17:29:57 GMT",
+      "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right - Reuters"
+    },
+    "7ebec8342d297c9803d9b93afcc789b575f7581e1d9ffb8baa50b97514087713": {
+      "ts": "Mon, 14 Dec 2026 18:21:00 GMT",
+      "title": "US judge blocks Trump administration's election, immigration conditions on counterterrorism grants - Reuters"
+    },
+    "e42ab97bb9e18fdc9037b182d103defc0073469f0148de7febb5c3b7462157c1": {
+      "ts": "Mon, 14 Dec 2026 06:39:40 GMT",
+      "title": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters"
+    },
+    "6d9ad9a4a87f04fba3b9c2278b9f2f315903c6f7fd508075eda6f19263b63a2d": {
+      "ts": "Mon, 07 Nov 2022 08:00:00 GMT",
+      "title": "How does the president's party fare in the midterms? - Reuters"
+    },
+    "990b764c01b798df15433ecdcd3fa9624695448ef18b1ccb7ee7cc70b062e25a": {
+      "ts": "Fri, 18 Dec 2026 10:29:30 GMT",
+      "title": "Local officials seek to halt vote on Trump's Washington construction projects - Reuters"
+    },
+    "98085ab0da2b55cb0db9324b976d6cfd5813ec3fbf75228b2ca2edb93221b0c7": {
+      "ts": "Fri, 18 Dec 2026 10:04:00 GMT",
+      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters"
+    },
+    "83d4d17324de8c1f919ddfda1e0d43a33ca929c3430eff4705d29c1d4e15f8c4": {
+      "ts": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "title": "Wall St Week Ahead Midterm US elections, earnings, jobs data loom for AI-wary stock market - Reuters"
+    },
+    "e7174078dffb866bee676407e810e945d07db5ae2980c5e6450b5b87895f1208": {
+      "ts": "Mon, 09 Feb 2026 08:00:00 GMT",
+      "title": "As Japan's Takaichi creates election history, only markets stand in her way - Reuters"
+    },
+    "12541ab055834309c2c78c7bdbb508ac573c798f9a795eff3363e102791e58e3": {
+      "ts": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "title": "Oil settles up around 4% as Iran's president vows to never surrender - Reuters"
+    },
+    "6979bca77317ca6c54388d23459dfa2d4969657adc5a879941cef33e73bd3819": {
+      "ts": "Wed, 08 Apr 2026 07:00:00 GMT",
+      "title": "Oil tumbles below $100 after Trump announces two-week ceasefire - Reuters"
+    },
+    "0d657cd9508399b306a97359e61b625ad48c7614e8431fd1e7b8ae46bd885f32": {
+      "ts": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "title": "Oil prices settle up about 3% as Houthi attack on Saudi Arabia lifts supply fears - Reuters"
+    },
+    "3d8c259aba67fdb06863d35b2ad8d89f5cc1de78fb37df1eb37769bd30dac491": {
+      "ts": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "title": "Vessel traffic through Hormuz dwindles this week as markets watch Iran-Oman talks - Reuters"
+    },
+    "d1b7cf2cf7791704642ac7cfb809927469687f71ef0077db86f783995c7aad7f": {
+      "ts": "Sun, 29 Mar 2026 07:00:00 GMT",
+      "title": "Pakistan hosts regional powers for Iran talks, with focus on Hormuz proposals - Reuters"
+    },
+    "912a2ecb64ec62513aa5d1da9f5bac00053c63da8808b3fd1885887ef43a5fcc": {
+      "ts": "Sun, 08 Nov 2026 08:00:00 GMT",
+      "title": "Trump says he is highly unlikely to order Iran strikes if talks progress - Reuters"
+    },
+    "efafb39bb466d147542fb4b564675394407160db7f964f0295f6dffeac081695": {
+      "ts": "Sat, 19 Dec 2026 05:36:01 GMT",
+      "title": "Iran's economy is under siege, but resisting collapse - Reuters"
+    },
+    "e05e5d8350b34dbfc7c600e33727c0db29690cfb3d07c2084ed8503dc77050f1": {
+      "ts": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "title": "Oil prices slide about 2% as US, Iran explore path out of war - Reuters"
+    },
+    "5cffa67ce310fb2637fb449903fbb78485a12e7a9604553ad0475f3f4c6cc625": {
+      "ts": "Fri, 10 Apr 2026 07:00:00 GMT",
+      "title": "US team heads to Iran talks in Pakistan with low expectations - Reuters"
+    },
+    "0f7978b57909c7d9e141517755f78b611c6e066c64f81c2f2a5f50eedd0ea01a": {
+      "ts": "Sun, 20 Dec 2026 22:09:00 GMT",
+      "title": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military - Gulf News"
+    },
+    "c68468825f21d01008525912fe489e675a8132fcedd1cad129e5cbd9049f8b24": {
+      "ts": "Sat, 19 Dec 2026 14:15:59 GMT",
+      "title": "The US got oil flowing through Hormuz again. Then Iran changed tactics - Ynetnews"
+    },
+    "8787727747ee9d2d4d0d79dbb459bd71617b1a7e91b3415a1bc454f7ad24cc18": {
+      "ts": "Sat, 19 Dec 2026 09:39:40 GMT",
+      "title": "US Treasury lifts Iran-related sanctions on six companies, nine tankers - The Jerusalem Post"
+    },
+    "6c75fe185cdca2cc7a70fa043cbaf55b7ee027a47d81ce4a7fa200c4aba540a5": {
+      "ts": "Mon, 21 Dec 2026 14:48:00 GMT",
+      "title": "DOJ turns to ancient body of law to capture Iranian oil tankers — 'we’d have to conduct a séance' - Fortune"
+    },
+    "7d4fa6428bb4a37dbfe3936b617eaca26709ca5433e28c24f1a066a011b39a2a": {
+      "ts": "Mon, 21 Dec 2026 14:02:10 GMT",
+      "title": "Strait of Hormuz ship attacks reach new weekly record - BBC"
+    },
+    "189e87c34604f0df92a5f7d0d14f5272ee2cefa338182251d176ef348fa95f63": {
+      "ts": "Mon, 21 Dec 2026 06:04:10 GMT",
+      "title": "Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation - The National"
+    },
+    "1a81d2d0cf5ddd7d7b88a62e98660d92e634f2c3536926462a1090c2cb0bf2ba": {
+      "ts": "Mon, 21 Dec 2026 05:44:20 GMT",
+      "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera"
+    },
+    "b826d464cfba85280d7cd5eb15c9e75a81e96b596b13b890536355e61ee6d78c": {
+      "ts": "Mon, 21 Dec 2026 05:04:04 GMT",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC"
+    },
+    "d53c7620928d945ab341456c2cb514b7978d2394b5c954485285e2d9df9746c3": {
+      "ts": "Mon, 21 Dec 2026 03:05:29 GMT",
+      "title": "174 ships turned back: US tightens naval blockade on Iran as USS Levin patrols Arabian Sea - Gulf News"
+    },
+    "00aaefedb0027b0b067d44e1207b9cd3b57ca4975302ff0f3f2472caf8824a2d": {
+      "ts": "Mon, 21 Dec 2026 01:51:23 GMT",
+      "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims - Fox News"
+    },
+    "42b30b1a56ff6047de87be22239bac3c09aa9452f7f622cb8436d648694f306e": {
+      "ts": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "title": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com"
+    },
+    "a7e3c1d7b4ce6aa72424723c97caecfaa6aec076f99a24bbe48eed5e77d1ef01": {
+      "ts": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "title": "Is the Strait of Hormuz Open? When It May Reopen | GOS - globaloilshock.com"
+    },
+    "692da3d8feaf9c1fcea0e1373801b4f21547f97c82bd559dcf5ef0bef3e0ce32": {
+      "ts": "Fri, 02 Oct 2026 16:13:47 GMT",
+      "title": "Reopening the Strait of Hormuz leaves US with mixed success - Defense Priorities"
+    },
+    "3aa0a83c93b17cac99180377d074b0fffb9b56ad77599c5e1a541a4d25b386a9": {
+      "ts": "Thu, 26 Mar 2026 07:00:00 GMT",
+      "title": "DW News. . Taiwan wants to boost its defenses against China. But a political standoff has stalled the plan. Both Washington and Beijing are watching every move. #dwgeopolitics - Facebook"
+    },
+    "ad6239e065435317376766de91717e9e3c5eb020a3e80ab016f5ac227cf6593f": {
+      "ts": "Thu, 17 Dec 2026 19:46:00 GMT",
+      "title": "Ban on Chinese cars makes US auto market envy of the world - Reuters"
+    },
+    "7e4670480e21d5caa2c3f9136d0b733654335b7238197d0ca06f84b5199d6f2c": {
+      "ts": "Thu, 17 Dec 2026 17:56:45 GMT",
+      "title": "Fed officials united on inflation fight, but keeping rate view cards close - Reuters"
+    },
+    "a75199c7dc3a59ccf16640d067c13b99a9638e574a82754952ff62006fa11325": {
+      "ts": "Thu, 17 Dec 2026 17:16:51 GMT",
+      "title": "Bank of England wrong-foots investors by holding rates but could move in February - Reuters"
+    },
+    "7862bace3e1f2136ee565ed89f7898d8de7e62307c8e0021f1a37cdbdf1ef6ef": {
+      "ts": "Thu, 17 Dec 2026 11:21:30 GMT",
+      "title": "ECB raises rates and opens door to further hike as inflation rises - Reuters"
+    },
+    "325ea8a69c6fdc2759509adcea0b2b785292f527e8bf578224a22ec4d46e0360": {
+      "ts": "Sun, 20 Dec 2026 18:04:32 GMT",
+      "title": "Drone strike disrupts oil pumping in southern Iraq - Euronews.com"
+    },
+    "4eaf3ccd592ae3cff7e0c4d66b8f0ea789c08f969f1fce11509f2d173e7cb307": {
+      "ts": "Sun, 20 Dec 2026 12:33:47 GMT",
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC"
+    },
+    "6c2b2f2bd887ce1f317bcddc59a7672648b7aac1c0524ae8a798f311341cf73e": {
+      "ts": "Sat, 19 Dec 2026 16:24:00 GMT",
+      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters"
+    },
+    "dd070a6ce9f6d5aa547a9195f4be514e856a5380b5c3bcf089bd51138bebbaaf": {
+      "ts": "Sat, 19 Dec 2026 09:03:00 GMT",
+      "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis - AFP.com"
+    },
+    "0490df0b20d397985a0c79fcb4c89cf9057273d813f6c1edaf95c5aa402baee5": {
+      "ts": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect"
+    },
+    "f39a39340e64d2897b2ce8c95b4517cb13547e50770c33ad07b8c3cdf366d23d": {
+      "ts": "Mon, 21 Dec 2026 20:26:06 GMT",
+      "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters"
+    },
+    "fb5245c53cc605178a15674c4669b1c8e85b5ca148c845f0851b9c2867d81117": {
+      "ts": "Mon, 21 Dec 2026 19:56:05 GMT",
+      "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg.com"
+    },
+    "a33652e3ab55b5a7316dfabec3347c0148dab3b3f868e4575e05e6d481e07f65": {
+      "ts": "Mon, 21 Dec 2026 19:45:34 GMT",
+      "title": "Wall St eyes fourth day of gains as Alphabet, Meta climb - Reuters"
+    },
+    "0c16c13be784ff5cbaed17e25ac65fc896fa03310eb1be747456f72f69eed86a": {
+      "ts": "Mon, 21 Dec 2026 19:18:35 GMT",
+      "title": "Gold slips to near three-week low as rate-hike bets lift yields - Reuters"
+    },
+    "5638b9ec344c8998d799cf023ce186b731add364931a368630e7807de91b5dae": {
+      "ts": "Mon, 21 Dec 2026 18:51:56 GMT",
+      "title": "Wall Street higher as investors eye AI, inflation risks - Reuters"
+    },
+    "932c915ec5fc677296825850805b3bbf40c64ca6323799d0687df3cd15cbe416": {
+      "ts": "Mon, 21 Dec 2026 18:45:18 GMT",
+      "title": "Oil prices choppy as market assesses Middle East attacks and supply expectations - Yahoo Finance"
+    },
+    "bec4b51d445b856645585533ccf840c387c4387b77967e336b50b00f7369608b": {
+      "ts": "Mon, 21 Dec 2026 17:02:49 GMT",
+      "title": "Another record wave of borrowing could shake global markets in 2027 - Reuters"
+    },
+    "4ae8146431e0ec7ad57e453674b453408119681e7c2459d994bb14d05f2f0304": {
+      "ts": "Mon, 21 Dec 2026 15:54:45 GMT",
+      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters"
+    },
+    "839234e2edff583fbb60a60e84cd0f603d4bd91a8eb49fd4b35f5e340fcb8da8": {
+      "ts": "Mon, 21 Dec 2026 14:42:00 GMT",
+      "title": "Crude Futures Rise As Middle East Tensions Persist - WSJ"
+    },
+    "5d9b8523ecaefe72c6ebccab584537fb6d354316493776c6a1ae0f2b6c2f0119": {
+      "ts": "Mon, 21 Dec 2026 13:47:10 GMT",
+      "title": "Oil prices on the rise as Mideast attacks threaten supply - Transport Topics"
+    },
+    "ed03827b4dc2bce4d113e5d401eb92cbb12403d7e88fb2f64f0466a61faf961c": {
+      "ts": "Mon, 21 Dec 2026 13:31:53 GMT",
+      "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out - Reuters"
+    },
+    "dbbe7b4b0dc774297b5869313d38628d2b52ed1f5cb66943782a024405c20614": {
+      "ts": "Mon, 21 Dec 2026 11:52:41 -0500",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme"
+    },
+    "6fa6d6d5dd6eb245ab97a109b88614dcd8f7032619d72d1421c2643167ef488e": {
+      "ts": "Mon, 21 Dec 2026 10:37:09 GMT",
+      "title": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag - Reuters"
+    },
+    "c731c05bfed8ae84e1eb1ef5b208cefa50585fc2c153a4330a19a29ccf1bf92b": {
+      "ts": "Mon, 21 Dec 2026 10:26:13 GMT",
+      "title": "OPEC was down in 2026 but it still has a role to play - The Arab Weekly"
+    },
+    "2bac6cae32852583ac00a1ca29d64482edbd0a80b9c5badfe3a05ceda5b0c944": {
+      "ts": "Mon, 21 Dec 2026 04:33:29 GMT",
+      "title": "Brent crude at $90.53/barrel: Mid-East tensions fuel oil market rally, tanker attacks raise concerns - Gulf News"
+    },
+    "4286c9990f4cb57be9647a18b1305214fa9d58311f109e1669f81ab42bf53d66": {
+      "ts": "Mon, 21 Dec 2026 00:35:48 GMT",
+      "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops - Fox News"
+    },
+    "9053e69929a249f42c9dbe997474dc11aa8aedc86b205d4276ac876fea86e7ff": {
+      "ts": "Mon, 16 Mar 2026 07:00:00 GMT",
+      "title": "Iran War Chokepoints Begin to Cast Doubt on Global Chip Supply - Bloomberg.com"
+    },
+    "6766d71cd0a981ddd5ace0c096febf1a26c507ac6a573052bd0fd211664a1864": {
+      "ts": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "title": "What the US-Iran Peace Deal Means for the Strait of Hormuz, Oil and Shipping - Bloomberg.com"
+    },
+    "2282910f378b7ba1634d0aa19511d6601f1d36e969b4a3b516f6eeecb9e520a0": {
+      "ts": "Mon, 08 Jan 2024 08:00:00 GMT",
+      "title": "Xi, Biden and the $10 Trillion Cost of War Over Taiwan - Bloomberg.com"
+    },
+    "24afe83014668b5218583ae77c3d7764f03a434c71453520e48c4ab0b42a53cd": {
+      "ts": "Fri, 23 Sep 2022 07:00:00 GMT",
+      "title": "China blockade would be act of war, Taiwan would not surrender, official says - Reuters"
+    },
+    "94f93f371018da0c25dca7972ad14909f980d6db7d506db8f7f3273653cabe16": {
+      "ts": "Fri, 18 Dec 2026 23:51:43 GMT",
+      "title": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk - Reuters"
+    },
+    "370fdcb9ed38949313aa8ea63eba1646c818a038de03c659d944cce70b7fade5": {
+      "ts": "Fri, 18 Dec 2026 23:15:03 GMT",
+      "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters"
+    },
+    "1cf1eae570d43e8e06494067c174b72980f476e80afd4533438bae449b1a3f01": {
+      "ts": "Fri, 18 Dec 2026 21:58:00 GMT",
+      "title": "DOJ lawyer who defended Trump policies wins Senate confirmation for judgeship - Reuters"
+    },
+    "aedb928c7313679fc613d24b3b8d36874abd99fd890fdb635c7fe92f2898231f": {
+      "ts": "Fri, 18 Dec 2026 16:12:39 -0500",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)"
+    },
+    "230f6f87f0974221a2b18df02e306d269824916ba9fd744d7735adb6acc69eeb": {
+      "ts": "Fri, 18 Dec 2026 15:19:10 GMT",
+      "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters"
+    },
+    "609097c230c387772c9a3a6844786139035568022178927a01e2a9a43e2c5fcd": {
+      "ts": "Fri, 18 Dec 2026 11:07:12 GMT",
+      "title": "Mapping the Market: Ray of hope for S&P 500 recovery - Reuters"
+    },
+    "c602b7326e13c4b31b82d2b597aa6d0ff7dbe8f8c5ba3091aeb3e6565a4c7e63": {
+      "ts": "Fri, 18 Dec 2026 10:55:00 GMT",
+      "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters"
+    },
+    "c993ea9a1e9a9cec8a1fcb23dbe5d49880fc03926a1da1312acf8166b22673ae": {
+      "ts": "Fri, 18 Dec 2026 09:03:57 GMT",
+      "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone - Reuters"
+    },
+    "2d667611b524c418f534f29f29ec959d2fa22e933c772d96e432a9f0cf1b90d4": {
+      "ts": "Fri, 18 Dec 2026 09:01:55 GMT",
+      "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall - Reuters"
+    },
+    "2f9529c7d62453dc594f917947e86b2b922dea8f2cea65d24c31c954c6280105": {
+      "ts": "Fri, 18 Dec 2026 01:55:40 GMT",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - Reuters"
+    },
+    "8e9e0fcfbd902f521a3aaa004f435a7319f9d1c68c9274f01d3af284bd5d59b9": {
+      "ts": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "Volvo Cars shares fall as CEO says it faces critical situation - Reuters"
+    },
+    "e2dc71c463aeecba30a0af1a84fefb1602f8bf5cc4097e44ef4d7a601c953fdf": {
+      "ts": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "title": "Xi, Modi and Putin attend SCO summit: What’s on the agenda? - Al Jazeera"
+    },
+    "844c69c069d8acc92d7f8754d6de37a09660ba94abfa2c303b616fdf757ba384": {
+      "ts": "Wed, 28 Oct 2026 22:38:30 GMT",
+      "title": "USD/JPY and EUR/JPY: Diverging Setups Ahead of ECB and BOJ - Forex.com"
+    },
+    "99350b212586ea5a2bdefac0e262a6a3f8d5ef8b292610e8403e9a581cf62eeb": {
+      "ts": "Tue, 15 Dec 2026 06:38:00 GMT",
+      "title": "U.S. Dollar Rally Hides Oversold Extremes Across Markets - Forex.com"
+    },
+    "ecd7e8205146c4b27768e9049c9e4e4e3defa9a33767d9627ce8adbd99fc3ee5": {
+      "ts": "Thu, 29 Oct 2026 20:43:08 GMT",
+      "title": "US Dollar Price Action Setups in Central Bank Week - Forex.com"
+    },
+    "2ea93245cf7b9d268734ea6ba939dfcac1d0cab0a7dc3f091746a83c50c9cc5e": {
+      "ts": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "title": "EUR/USD, EUR/JPY: Hawkish Fed Weighs on Euro as Yen Bulls Struggle - Forex.com"
+    },
+    "abcea7ae5576cc8c21a4fb2c78fae97f4087060f851d39fdd550133702f944c7": {
+      "ts": "Sun, 20 Dec 2026 23:55:00 GMT",
+      "title": "Dollar Index Extends Rally to Sixth Straight Week as Won-Dollar Exchange Rate Tests 1,350 Resistance - BigGo Finance"
+    },
+    "a3c1cf2efb8e8e1b4eb22349d090a1f963d20de4e59936d5583d26cd77cf58c9": {
+      "ts": "Sun, 20 Dec 2026 16:30:44 GMT",
+      "title": "Central banks diverge amid persistent inflation: ECB, BoJ tighten as BoE holds - Kuwait Times"
+    },
+    "42badf6bb411e649bdc793933b79d1c85fa5f49f76397456951b3247ea25fe2b": {
+      "ts": "Sun, 20 Dec 2026 07:12:36 GMT",
+      "title": "BoJ Rate Moves Up to 1.50% | 19 Dec 2026 - www.tmgm.com"
+    },
+    "65b4c4a527d33f91d548918dd4a4bc8e7400b219429872e1f0cbf1991cb34d44": {
+      "ts": "Sun, 20 Dec 2026 03:15:32 GMT",
+      "title": "BoJ Rate Increased to 1.50% | 19 Dec 2026 - www.tmgm.com"
+    },
+    "796f19bb1ae349cd323ca763fd13ed127d65eeceb5a4f64a67213895ec6650c7": {
+      "ts": "Sun, 08 Nov 2026 08:00:00 GMT",
+      "title": "Taiwan Stocks Plunge Over 10,000 Points Before National Stabilization Fund Steps In; Former Anchor Liu Hsin-tung Buys TSMC and 0050 in Batches, Laments 'The Market Has More Patience Than I Do' - BigGo Finance"
+    },
+    "714eff1927af591b5b231d2abbee963a6d2f1b125350371c27310b4a7acc5b10": {
+      "ts": "Sat, 19 Dec 2026 13:51:56 GMT",
+      "title": "BoJ Raises Rate to 1.50% | 19 Dec 2026 - www.tmgm.com"
+    },
+    "fc4106adf87b9ea0f8e8946fe2cdfd4678ca8d5db96d9f9376600482cd734f67": {
+      "ts": "Sat, 19 Dec 2026 07:23:13 GMT",
+      "title": "USD rises for eight consecutive weeks, yen remains weak despite Bank of Japan interest rate hike. - Vietnam.vn"
+    },
+    "0518efe82b9cff0055a8070f80128fd235d82c9eb4eaf4a2f29bba65a8c617fb": {
+      "ts": "Sat, 19 Dec 2026 00:29:41 GMT",
+      "title": "Yen Falls Back to Upper 161 Range in New York; Fed Rate-Hike Expectations and Stock Gains Spur Dollar Buying - BigGo Finance"
+    },
+    "95f26d5f6c3fc1663562529f79d80e18054c471541444d447740a698fb950603": {
+      "ts": "Mon, 21 Dec 2026 04:54:45 GMT",
+      "title": "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast? - Forex.com"
+    },
+    "32335533a6351653604aa5dfbdf582a17589d8dd9538fc960a70fe59b4799ed8": {
+      "ts": "Mon, 21 Dec 2026 04:00:00 GMT",
+      "title": "US dollar nears 21-month high as inflation data looms - IDNFinancials"
+    },
+    "58d2554ca351d89564bde60b29ef87efee6fd753bda31a86dc2a9a2707a63324": {
+      "ts": "Mon, 21 Dec 2026 02:44:03 GMT",
+      "title": "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - Forex.com"
+    },
+    "1262c1df8cc0aa900280708b627cdaf1c7baca50a93f98102fa217fc246012d5": {
+      "ts": "Mon, 21 Dec 2026 01:25:00 GMT",
+      "title": "Dollar Holds Near 21-Month Peak as Holiday Trading Thins Ahead of PCE Data - BigGo Finance"
+    },
+    "be9ba474c19213444092d4ebb4e122686bc505ecf3ec319435b0451f98e4a4a7": {
+      "ts": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "title": "JGBs steady, Nikkei eases from record high as BOJ rate decision looms - investingLive"
+    },
+    "98170a80798f5a75b51c62d199c25138d3cf2606c48577fa5f8bd3657b7ed771": {
+      "ts": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "title": "Global Market: Japan stocks see sector rotation as tech shares tumble - The Economic Times"
+    },
+    "40c87a334ffcf3a1cb8afc653919f1164f958244db9f35cf82180f887f965d52": {
+      "ts": "Fri, 31 Jul 2026 07:00:00 GMT",
+      "title": "Nikkei Jumps 2,494 Points as BOJ Hold and AI Rebound Lift Tokyo - News On Japan"
+    },
+    "079a96f57d13c5ae7fba0261619f660877fa70294c44b2393f9662fbec598a79": {
+      "ts": "Fri, 18 Dec 2026 21:07:02 GMT",
+      "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027 By Investing.com - Investing.com India"
+    },
+    "2a06d4e3726b3be513a391309c4c82015ee1bb4c669013d4f017e80b28d57b55": {
+      "ts": "Fri, 18 Dec 2026 21:06:18 GMT",
+      "title": "China Markets Rally As Authorities Take Steps To Lift Sentiment - NDTV Profit"
+    },
+    "90f94419c02ddcc684e77b4e366cb454fec84d08698a4d77d6038cb27a567b4a": {
+      "ts": "Fri, 18 Dec 2026 07:13:00 GMT",
+      "title": "Forex Today: BoJ hike lifts Japanese Yen as US Dollar correction continues - www.tmgm.com"
+    },
+    "b6247c882128f4a7ed7a5ced7469d58e5b887329e3e216d77d4c44654d9c3e3a": {
+      "ts": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "title": "Taiwan orders regulator to stabilize stock market - Taipei Times"
+    },
+    "186ab310037a59a282b413cb51a6634e6d1760dafdf71e3916b70325f06e5a09": {
+      "ts": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "title": "Philadelphia Semiconductor Index Jumps 4.7%… Samsung Electronics Up 3%, SK Hynix Up 7% - BigGo Finance"
+    },
+    "daad1e01194bffbdec8e2c4ceef0cad4575655a52ae6b7ab0f9d9c270cdb4dea": {
+      "ts": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "title": "European stocks recover some AI losses; FTSE 100 gains 3.4% on week as euro nears 19-month low - CEO Economy"
+    },
+    "b1593655a22f94ec07afa6002c901f8ea76e2293f6085a1a75ec03c6cb2b5ad3": {
+      "ts": "Sun, 20 Dec 2026 22:48:00 GMT",
+      "title": "[Market Preview] U.S. Signals Expanded Semiconductor Export Possibilities... 'Samsung Electronics, SK Hynix, Year-End Rally Expectations Rise' - Aju Press"
+    },
+    "55c980ff27836eee1f41dfafef7998ee7297467ddd29866ab9083b4ab879251d": {
+      "ts": "Sat, 19 Dec 2026 21:35:00 GMT",
+      "title": "South Korea's KOSPI Tests Rebound at 5,150 as December Exports, U.S. PCE to Decide Year-End Rally - BigGo Finance"
+    },
+    "b15a722f04ac6dad911701e80e36dafdf8bce88386073795de04702f322f0e3a": {
+      "ts": "Mon, 21 Dec 2026 15:03:36 GMT",
+      "title": "KOSPI Jumps Nearly 3% to Highest Close Since Dec. 10 as Chip Exports Soar and Samsung, Hyundai Motor Surge - International Business Times Australia"
+    },
+    "d787a8ba2155e2549e2cb4d63ec51bc8f274858b7e00d12f8ca03516e15a78ec": {
+      "ts": "Mon, 21 Dec 2026 08:34:04 GMT",
+      "title": "Kospi jumps nearly 3% as sentiment rises with robust export data - Korea JoongAng Daily"
+    },
+    "13af17ec82e8934f171ed45641810d45c8cca6678ac3187d86af13532e365858": {
+      "ts": "Mon, 21 Dec 2026 07:26:00 GMT",
+      "title": "Institutional Investors Buy 1.3 Trillion Won of South Korean Stocks; Samsung Electronics Surges 4.2%, SK Hynix Recovers to 1.24 Million Won - BigGo Finance"
+    },
+    "d98fba31a6205fbe80775ff6ac42802ae8967b62db7b2dbb903870b28998a58f": {
+      "ts": "Mon, 21 Dec 2026 05:55:00 GMT",
+      "title": "South Korea's KOSPI Jumps 2.7% on Institutional Buying of approximately $1.0 Billion; Hyundai Motor Soars 12%, Index Nears 5,300 - BigGo Finance"
+    },
+    "787d8e95da4232202225e3001897da7c1ffd64ec4d72fdeadbdff2b735a878d9": {
+      "ts": "Mon, 21 Dec 2026 05:31:44 GMT",
+      "title": "South Korean stocks surge over 2% as chipmakers rally on strong export growth - The Economic Times"
+    },
+    "7badf44e7563a0f81f11671d4dc35c4f4034a769b8c41c24bc4519dcf8ac2ece": {
+      "ts": "Mon, 21 Dec 2026 01:49:10 GMT",
+      "title": "Samsung, SK Hynix Lift South Korea to No. 2 in Economist Ranking, but KOSPI Slide Weighs - 국민일보"
+    },
+    "c7ea0c21cbd4cddb47ac3f4fd6484096fef7e47d7b64e8585926fc3b2327fbdd": {
+      "ts": "Fri, 20 Feb 2026 08:00:00 GMT",
+      "title": "European stocks close higher after U.S. Supreme Court strikes down Trump's tariffs - CNBC"
+    },
+    "5dd2f66c2fa55101e7c4d49c9c49b0d060a79daff36d3922e2279ffd61f0fac2": {
+      "ts": "Fri, 18 Dec 2026 17:00:00 GMT",
+      "title": "EURO STOXX 50 I (^STOXX50E) charts, data and news - Yahoo Finance UK"
+    },
+    "4432a2e7fd5fcc1ea7522dd906ab7e1a11148bc6f26df72622035ebed9baad14": {
+      "ts": "Fri, 18 Dec 2026 06:40:34 GMT",
+      "title": "Actualités par Matriks sur TradingView, 2026-12-18 - TradingView"
+    },
+    "34e2a56d55012ac37dd9f0d834af26d1318383f8299dae8d629282646aef9dc6": {
+      "ts": "2026-12-21 21:37:54",
+      "title": "Powerfleet stock drops after CEO Steve Towe announces departure"
+    },
+    "6c1771aa0e9f93cc9ac60065b033e949937671901378513ae8883d1701c6fd87": {
+      "ts": "2026-12-21 21:35:24",
+      "title": "KLX Energy Services stock jumps after $10M share buyback approval"
+    },
+    "487846f3fffe2e4ae270d418b1503883e45161e6ca19b2fe147018b7778a3773": {
+      "ts": "2026-12-21 21:24:32",
+      "title": "Gold dips to kick off the week as traders eye upcoming inflation data for Fed cues"
+    },
+    "dd2b8f32f10a4f8daad9133884149a6ae972efef1375fe5cb02ac98efc37dba4": {
+      "ts": "2026-12-21 21:16:09",
+      "title": "TSX closes green despite gold slump as investors await U.S. inflation data"
+    },
+    "b593496b948aa2c620f1aa6dac165e01a76c1d1bf5c036936eb4f889c2390475": {
+      "ts": "2026-12-21 21:08:32",
+      "title": "Wall Street ends higher, kicking off penultimate week of 2026 on a positive note"
+    },
+    "781fe0e892944f91ca6b858291b77903d87d86689fcd8f923fd81bafca869b24": {
+      "ts": "2026-12-21 20:46:16",
+      "title": "Anthropic latest launch hits Autodesk, Synopsys shares Monday"
+    },
+    "bded3c47ef4db7cbcee1b833d0731b33ae16a5daf3a1930d78f9b0c6055a93c4": {
+      "ts": "2026-12-21 20:46:01",
+      "title": "Dollar pauses relentless rally after longest weekly win streak since November 2024"
+    },
+    "ea494f9d3cf8513408ca3f5204b6891db10cc72815d16cd0d994c9e3c1dda2a9": {
+      "ts": "2026-12-21 20:43:34",
+      "title": "Wells Fargo names its top picks in transportation for 2027"
+    },
+    "41d4f1b36ecee24006101d68db83848a37cf8057bfb1dfe179b556807943d66a": {
+      "ts": "2026-12-21 20:41:07",
+      "title": "Musk’s donated SpaceX shares distributed to US kids via Trump Accounts"
+    },
+    "c646da91cbb7ac6c8ba41c61332a9c86b92c530da8e1cc2528e77fc5c433f7af": {
+      "ts": "2026-12-21 20:33:31",
+      "title": "AlTi Global shares jump on buyout talks report"
+    },
+    "072ba2bf584f975dcb0408262ca0dd71b3d2e73cb604a8546db4302d92b6943f": {
+      "ts": "2026-12-21 20:12:27",
+      "title": "Some Oracle executives want to shrink workforce below 100,000, report says"
+    },
+    "2a95bcdadfaaef100fa927cc28f20b0764e68a23b65068aaeabfac9c74dae56d": {
+      "ts": "2026-12-21 20:02:55",
+      "title": "Canadian yields climb amid move to equities from bonds as 2026 winds down"
+    },
+    "98540913e6352690086e46ac574755e77995e46b6e2584d4f56f2c4a47934e78": {
+      "ts": "2026-12-21 19:48:19",
+      "title": "Anthropic launches two AI models amid safety policy backlash"
+    },
+    "7c895f1929172ab06100ad01013cb6408466e2b23e240b5f29782d36002921c3": {
+      "ts": "2026-12-21 19:45:47",
+      "title": "Loonie kicks off the week on a positive note amid dip in the U.S. dollar"
+    },
+    "555bcaf7a3270fdec5f2140f2200f428b40759933840adc93897ff9c5a193179": {
+      "ts": "2026-12-21 19:34:17",
+      "title": "Anthropic shares sink on Nasdaq 100 debut as ’DeClaude’ calls spread"
+    },
+    "9455a8eff4ead0d57284af208d0be6f4050819825fe05afe5651d51e41b18e49": {
+      "ts": "2026-12-21 18:55:50",
+      "title": "Huang apologizes to Nvidia staff, says he’s \"all in\""
+    },
+    "85b238283401810aab894c429ddc1c3d8cee7643f3d90e68e073152fc47f5c8d": {
+      "ts": "2026-12-21 18:50:17",
+      "title": "Democrats prepare early push to restore Obamacare subsidies, WSJ reports"
+    },
+    "3eaf90ad519c391ba007e98ea7e94b300077829722360b8938bd113eef9e9dff": {
+      "ts": "2026-12-21 18:22:45",
+      "title": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%"
+    },
+    "d0aff0450037ced5187da05771881ebc827faccd93ab0efae96c666f4392e8af": {
+      "ts": "2026-12-21 18:14:08",
+      "title": "Gap HQ layoffs, store closures to affect at least 215 jobs, filings show"
+    },
+    "c1eaf877c873899e8b42d0e1bb2d5a89ff258518c8742ccb770f9c6e361d006a": {
+      "ts": "2026-12-21 17:09:45",
+      "title": "European stocks climb amid strength in tech, defense shares"
+    },
+    "daf6a9c7ded45d80ba420683dc4f08578700ac803ef7db388f8cd78f62f4a7e2": {
+      "ts": "Thu, 17 Dec 2026 15:38:45 GMT",
+      "title": "US chip stocks surge today as Nvidia, AMD and Micron rally. Why Bank of America warns of another 15% drop - The Economic Times"
+    },
+    "b0d4001031c0884eaf4aa61c178c94891fa49d42e427fce0fc1e3d0c525c2368": {
+      "ts": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "title": "Not Nvidia. Not AMD. 2 Chip Stocks I'd Buy Before the End of the Year. - The Motley Fool"
+    },
+    "64aaa0fc672508f3c0b83b4b6a0d33e023ac089ff096422384349e15dc0d9c42": {
+      "ts": "Sat, 19 Dec 2026 09:14:39 GMT",
+      "title": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed? - Livemint"
+    },
+    "664756753ccb543776b4669874cd1ffc065c0a42f3792ea639bd569ce6cefc88": {
+      "ts": "Mon, 21 Dec 2026 13:27:29 GMT",
+      "title": "What Is Going on With AMD Stock on Monday? - Benzinga"
+    },
+    "a2534f30c7cec5c684eb508174bcbb966af69ee98e1fa3c8b189e46204b25f79": {
+      "ts": "Mon, 21 Dec 2026 13:25:29 GMT",
+      "title": "Oil surges past $90 a barrel as 10-year Treasury yield nears 5% on Mideast fears - CEO Economy"
+    },
+    "b02538ad0b510a14369e1e281272e69a3005d422f1feae59727ad2d7b489a244": {
+      "ts": "Fri, 18 Dec 2026 16:12:43 GMT",
+      "title": "AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) - Seeking Alpha"
+    },
+    "d2d8ab5fd68fd68b6d06c6d94d1afc559fadda538ddeffefce2846b5876a89a0": {
+      "ts": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss - Reuters"
+    },
+    "17206277be23adc64d148d86f837bfd39157384dc6501b1a5ab80f74341c491f": {
+      "ts": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "title": "TSMC Makes the Chips for Both Nvidia and AMD. Here's What a $5,000 Investment Could Be Worth by 2030. - The Motley Fool"
+    },
+    "acf73adccfec8f9304d45fd1e426160ddcafd2f4c8822920661140da8180f771": {
+      "ts": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "title": "AI Chip Selloff Continues: Nvidia, Arm, AMD & Broadcom Slide on Nasdaq - Coinpaper"
+    },
+    "6d8c0709c9dc14295c2c8a51ac524a16bb0ac0c0ddb559807700a59d288c53c3": {
+      "ts": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "title": "Sensex falls over 740 points, Nifty sheds 0.76% as crude surges, RBI policy caution weighs on sentiment - bfsi.economictimes.indiatimes.com"
+    },
+    "e5b29c11eacca3fb65d9e4ee4f7c4d592da809b92a527901105da72cfe48c931": {
+      "ts": "Thu, 17 Dec 2026 10:09:01 GMT",
+      "title": "Wall Street Futures Gain 1.3% as AI Spending Announcements and Micron Earnings Take Centre Stage: Dow Jones, S&P, Nasdaq - Yahoo Finance UK"
+    },
+    "560306a2c97e938931160731833e401ffde98f582947644ca31e75474350d458": {
+      "ts": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing - AOL.ca"
+    },
+    "d1dec8f0781592d1a0182bdea0738985a5bb63efb3ef5f6a17bb1a5199ea1d82": {
+      "ts": "Sun, 23 Aug 2026 07:00:00 GMT",
+      "title": "How S&P 500, Nasdaq, Dow Futures Are Moving As Trump’s ‘Economic D-Day’ On Iran, Nvidia Earnings Loom - Yahoo Finance"
+    },
+    "d0235f83296096931589c44eef28164261b3e6217106a0abb2a701681da6a481": {
+      "ts": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "title": "Stock Market Today (Oct. 26, 2026): Nasdaq, S&P 500 jump after Anthropic IPO announcement; Fed and earnings anticipation - Yahoo Finance"
+    },
+    "5ddcd45b1bac34cc853dfaa1283e0dad1388037ecabf4cead36f2f46ea0a4e4c": {
+      "ts": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "title": "Stock Market Today (Oct. 19, 2026): Nasdaq climbs as tech rebounds from sell-off - Yahoo Finance"
+    },
+    "9a1485612c36d94118992e16975ebd949e219a9e86b46c484e2ccbe2602ec1bf": {
+      "ts": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises - The Economic Times"
+    },
+    "8c19a69178dfe0254db33d566c804df2658b900606ff640153784ff0acabbed6": {
+      "ts": "Fri, 05 Jun 2026 07:00:00 GMT",
+      "title": "Wall Street Futures Retreat as Middle East Uncertainty Deepens and Jobs Report Looms: Dow Jones, S&P, Nasdaq - Yahoo Finance UK"
+    },
+    "1cd97ba3e74083b68dd47aa3d3983d52ca19672e0a68172d8af80d07c9134c45": {
+      "ts": "Thu, 27 Aug 2026 03:32:11 GMT",
+      "title": "AUD/USD, ASX 200: Household Spending Bolsters RBA Hike Bets - Forex.com"
+    },
+    "a461fea5e88993c0ec4e2cd3f5a0c906f9a2920b7de14d32364f22723cbfdbd9": {
+      "ts": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "Inflation Surprises To The Upside, RBA Rate Cuts Priced Further Out - TheBull.com.au"
+    },
+    "010b12e4a76e8291399a6432b7f784b64f8b3e1c0a1e40beaee5724a8a66e4ae": {
+      "ts": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "title": "The Morning Catch-Up: ASX set to rebound as RBA decision looms and oil plunges - Proactive financial news"
     }
   },
   "state": {
